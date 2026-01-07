@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Services | Nawlakhe Solar</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    
+    <div class="floating-contact">
+        <a href="https://wa.me/919579892991" class="float-btn float-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="tel:9579892991" class="float-btn float-phone"><i class="fas fa-phone-alt"></i></a>
+    </div>
+
+    <div class="top-bar"><div class="container top-content"><div><i class="fas fa-phone-alt"></i> 9579892991</div></div></div>
+    
+    <nav>
+        <div class="container nav-content">
+            <div class="logo">Nawlakhe <span>Solar</span></div>
+            <div class="menu-toggle" onclick="toggleMenu()"><i class="fas fa-bars"></i></div>
+            <ul class="nav-links">
+                <li><a href="index.html" data-key="navHome">Home</a></li>
+                <li><a href="about.html" data-key="navAbout">About</a></li>
+                <li><a href="services.html" class="active" data-key="navServices">Services</a></li>
+                <li><a href="gallery.html" data-key="navGallery">Gallery</a></li>
+                <li><a href="contact.html" data-key="navContact">Contact</a></li>
+                <li><button class="lang-btn" onclick="toggleLang()">EN / MR</button></li>
+                <li><a href="contact.html" class="btn-quote" data-key="navQuote">Get Quote</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-header"><h1 data-key="servHeader">Our Services</h1></div>
+
+    <!-- Services Grid -->
+    <section class="section">
+        <div class="container">
+            <div class="vision-grid">
+                <div class="service-card" data-aos="fade-up">
+                    <i class="fas fa-home" style="font-size: 3rem; color: var(--primary-orange);"></i>
+                    <h3 data-key="servResTitle">Residential Solar</h3>
+                    <p data-key="servResDesc">Subsidy up to 78,000.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-store" style="font-size: 3rem; color: var(--primary-orange);"></i>
+                    <h3 data-key="servComTitle">Commercial Solar</h3>
+                    <p data-key="servComDesc">Save business costs.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-tractor" style="font-size: 3rem; color: var(--primary-orange);"></i>
+                    <h3 data-key="servPumpTitle">Solar Pumps</h3>
+                    <p data-key="servPumpDesc">Water for farms.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section class="section" style="background: #f4f4f4;">
+        <div class="container">
+            <h2 class="section-title" data-key="tableTitle">Solar vs Grid</h2>
+            <div style="overflow-x:auto;">
+                <table class="compare-table">
+                    <tr>
+                        <th data-key="thFeature">Feature</th>
+                        <th data-key="thSolar">Solar System</th>
+                        <th data-key="thGrid">Regular Grid</th>
+                    </tr>
+                    <tr>
+                        <td data-key="tdBill">Monthly Bill</td>
+                        <td data-key="tdZero" style="color:green; font-weight:bold;">Zero / Minimal</td>
+                        <td data-key="tdHigh" style="color:red;">Very High & Rising</td>
+                    </tr>
+                    <tr>
+                        <td data-key="tdReliable">Reliability</td>
+                        <td data-key="tdHighRel">High (25 Yrs Warranty)</td>
+                        <td data-key="tdLowRel">Power Cuts</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title" data-key="faqHeader">FAQ</h2>
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div class="faq-item">
+                    <div class="faq-question"><span data-key="q1">Subsidy?</span><i class="fas fa-chevron-down faq-icon"></i></div>
+                    <div class="faq-answer"><p data-key="a1">Up to 78k.</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question"><span data-key="q2">Loan?</span><i class="fas fa-chevron-down faq-icon"></i></div>
+                    <div class="faq-answer"><p data-key="a2">Yes available.</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question"><span data-key="q3">Space?</span><i class="fas fa-chevron-down faq-icon"></i></div>
+                    <div class="faq-answer"><p data-key="a3">100sqft per kW.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer><div class="container"><p>&copy; 2024 Nawlakhe Solar.</p></div></footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
